@@ -1,0 +1,6 @@
+{
+  "name": "Agenda de Fletes",
+  "description": "Agenda y gestor de mudanzas y fletes con estimación de duración, control de conflictos de horarios y almacenamiento local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
